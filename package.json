@@ -1,0 +1,23 @@
+{
+  "name": "bookreview-platform",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend/frontend && npm run dev",
+    "build": "cd frontend/frontend && npm run build",
+    "build:backend": "cd backend && npm install",
+    "build:frontend": "cd frontend/frontend && npm install && npm run build",
+    "start": "cd backend && npm start",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend/frontend && npm install",
+    "deploy": "node deploy.js",
+    "vercel-build": "npm run build:frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,40 @@
+import mongoose from 'mongoose';
+
+const reviewSchema = new mongoose.Schema(
+  {
+    bookId: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'Book',
+      required: [true, 'Book reference is required']
+    },
+    userId: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'User',
+      required: [true, 'User reference is required']
+    },
+    rating: {
+      type: Number,
+      required: [true, 'Rating is required'],
+      min: [1, 'Rating must be at least 1'],
+      max: [5, 'Rating must be at most 5']
+    },
+    reviewText: {
+      type: String,
+      required: [true, 'Review text is required'],
+      trim: true,
+      minlength: [5, 'Review must be at least 5 characters']
+    }
+  },
+  {
+    timestamps: { createdAt: 'createdAt', updatedAt: false }
+  }
+);
+
+// Prevent duplicate review by same user for same book
+reviewSchema.index({ bookId: 1, userId: 1 }, { unique: true });
+reviewSchema.index({ bookId: 1, createdAt: -1 });
+
+const Review = mongoose.model('Review', reviewSchema);
+export default Review;
+
+

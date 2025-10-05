@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design System Demo</title>
+    <link rel="stylesheet" href="./src/index.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Include our custom CSS here for demo purposes */
+        @import url('./src/index.css');
+    </style>
+</head>
+<body class="bg-primary text-primary">
+    <div class="min-h-screen">
+        <!-- Header -->
+        <header class="glass-light backdrop-blur-lg sticky top-0 z-50 border-b border-color">
+            <div class="max-w-6xl mx-auto px-4 py-4">
+                <div class="flex items-center justify-between">
+                    <h1 class="gradient-text text-2xl font-bold font-poppins">Design System</h1>
+                    <button id="theme-toggle" class="btn-secondary">
+                        🌙 Toggle Theme
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="py-20 px-4">
+            <div class="max-w-4xl mx-auto text-center animate-fade-in">
+                <h1 class="gradient-text text-responsive-3xl font-bold font-poppins mb-6">
+                    Modern Design System
+                </h1>
+                <p class="text-responsive-lg text-secondary mb-8 max-w-2xl mx-auto">
+                    A comprehensive design system built with Tailwind CSS featuring glassmorphism, 
+                    custom animations, and seamless dark/light theme switching.
+                </p>
+                <div class="flex flex-wrap gap-4 justify-center">
+                    <button class="btn-primary animate-scale-in">
+                        Get Started
+                    </button>
+                    <button class="btn-secondary hover-lift">
+                        View Documentation
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Grid -->
+        <section class="py-16 px-4">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-responsive-2xl font-bold text-center mb-12 font-poppins">
+                    Design System Features
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Feature Cards -->
+                    <div class="card p-6 hover-lift animate-slide-up">
+                        <div class="w-12 h-12 gradient-bg rounded-lg mb-4 animate-float"></div>
+                        <h3 class="text-xl font-semibold mb-3 font-poppins">Custom Animations</h3>
+                        <p class="text-secondary">Smooth animations including fade-in, slide-up, scale-in, shimmer, and float effects.</p>
+                    </div>
+
+                    <div class="card p-6 hover-lift animate-slide-up" style="animation-delay: 0.1s;">
+                        <div class="w-12 h-12 gradient-bg-secondary rounded-lg mb-4 animate-pulse-soft"></div>
+                        <h3 class="text-xl font-semibold mb-3 font-poppins">Glassmorphism</h3>
+                        <p class="text-secondary">Modern glass morphism effects with backdrop blur and transparency options.</p>
+                    </div>
+
+                    <div class="card p-6 hover-lift animate-slide-up" style="animation-delay: 0.2s;">
+                        <div class="w-12 h-12 bg-secondary rounded-lg mb-4 animate-spin-slow"></div>
+                        <h3 class="text-xl font-semibold mb-3 font-poppins">Theme Switching</h3>
+                        <p class="text-secondary">Seamless dark and light theme switching with CSS variables.</p>
+                    </div>
+
+                    <div class="card p-6 hover-lift animate-slide-up" style="animation-delay: 0.3s;">
+                        <div class="w-12 h-12 gradient-bg rounded-lg mb-4"></div>
+                        <h3 class="text-xl font-semibold mb-3 font-poppins">Google Fonts</h3>
+                        <p class="text-secondary">Inter and Poppins fonts with optimized loading and display settings.</p>
+                    </div>
+
+                    <div class="card p-6 hover-lift animate-slide-up" style="animation-delay: 0.4s;">
+                        <div class="w-12 h-12 bg-primary-start rounded-lg mb-4"></div>
+                        <h3 class="text-xl font-semibold mb-3 font-poppins">Responsive Typography</h3>
+                        <p class="text-secondary">Clamp-based responsive font sizes that scale beautifully across devices.</p>
+                    </div>
+
+                    <div class="card p-6 hover-lift animate-slide-up" style="animation-delay: 0.5s;">
+                        <div class="w-12 h-12 bg-secondary rounded-lg mb-4"></div>
+                        <h3 class="text-xl font-semibold mb-3 font-poppins">Accessibility</h3>
+                        <p class="text-secondary">Built-in focus states, reduced motion support, and semantic color utilities.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Glass Morphism Demo -->
+        <section class="py-16 px-4 bg-gradient-to-br from-purple-500/20 to-indigo-500/20">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-responsive-2xl font-bold text-center mb-12 font-poppins">
+                    Glassmorphism Examples
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="glass rounded-2xl p-8 animate-scale-in">
+                        <h3 class="text-xl font-semibold mb-4 font-poppins">Standard Glass</h3>
+                        <p class="text-secondary mb-4">
+                            This card uses the standard glass effect with moderate blur and transparency.
+                        </p>
+                        <button class="btn-primary">Learn More</button>
+                    </div>
+
+                    <div class="glass-heavy rounded-2xl p-8 animate-scale-in" style="animation-delay: 0.2s;">
+                        <h3 class="text-xl font-semibold mb-4 font-poppins">Heavy Glass</h3>
+                        <p class="text-secondary mb-4">
+                            This card uses the heavy glass effect with stronger blur and enhanced depth.
+                        </p>
+                        <button class="btn-secondary">Explore</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Button Showcase -->
+        <section class="py-16 px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-responsive-2xl font-bold mb-12 font-poppins">
+                    Interactive Elements
+                </h2>
+                
+                <div class="flex flex-wrap gap-4 justify-center mb-8">
+                    <button class="btn-primary">Primary Button</button>
+                    <button class="btn-secondary">Secondary Button</button>
+                    <button class="interactive bg-surface border border-color px-6 py-3 rounded-lg">
+                        Interactive Element
+                    </button>
+                </div>
+
+                <div class="flex flex-wrap gap-4 justify-center">
+                    <div class="hover-scale bg-surface border border-color p-4 rounded-lg cursor-pointer">
+                        <span class="text-sm">Hover to Scale</span>
+                    </div>
+                    <div class="hover-lift bg-surface border border-color p-4 rounded-lg cursor-pointer">
+                        <span class="text-sm">Hover to Lift</span>
+                    </div>
+                    <div class="hover-rotate bg-surface border border-color p-4 rounded-lg cursor-pointer">
+                        <span class="text-sm">Hover to Rotate</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Typography Demo -->
+        <section class="py-16 px-4 bg-secondary/5">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-responsive-2xl font-bold text-center mb-12 font-poppins">
+                    Typography Scale
+                </h2>
+                
+                <div class="space-y-6">
+                    <div>
+                        <h1 class="text-responsive-3xl font-bold font-poppins gradient-text">
+                            Responsive 3XL Heading
+                        </h1>
+                        <p class="text-sm text-secondary mt-1">font-poppins text-responsive-3xl</p>
+                    </div>
+                    
+                    <div>
+                        <h2 class="text-responsive-2xl font-bold font-inter">
+                            Responsive 2XL Heading
+                        </h2>
+                        <p class="text-sm text-secondary mt-1">font-inter text-responsive-2xl</p>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-responsive-xl font-semibold">
+                            Responsive XL Heading
+                        </h3>
+                        <p class="text-sm text-secondary mt-1">text-responsive-xl</p>
+                    </div>
+                    
+                    <div>
+                        <p class="text-responsive-base">
+                            This is responsive base text that scales beautifully across all device sizes. 
+                            It uses CSS clamp() for fluid typography.
+                        </p>
+                        <p class="text-sm text-secondary mt-1">text-responsive-base</p>
+                    </div>
+                    
+                    <div>
+                        <small class="text-responsive-sm text-secondary">
+                            This is responsive small text perfect for captions and metadata.
+                        </small>
+                        <p class="text-sm text-secondary mt-1">text-responsive-sm</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Loading States -->
+        <section class="py-16 px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-responsive-2xl font-bold text-center mb-12 font-poppins">
+                    Loading States
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="card p-6">
+                        <h3 class="text-lg font-semibold mb-4">Skeleton Loading</h3>
+                        <div class="space-y-3">
+                            <div class="skeleton h-4 w-3/4"></div>
+                            <div class="skeleton h-4 w-1/2"></div>
+                            <div class="skeleton h-4 w-5/6"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="card p-6">
+                        <h3 class="text-lg font-semibold mb-4">Shimmer Effect</h3>
+                        <div class="animate-shimmer bg-surface border border-color rounded-lg h-32 flex items-center justify-center">
+                            <span class="text-secondary">Loading...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="py-12 px-4 border-t border-color">
+            <div class="max-w-4xl mx-auto text-center">
+                <p class="text-secondary mb-4">
+                    Built with modern CSS practices and Tailwind CSS
+                </p>
+                <div class="flex justify-center gap-4">
+                    <span class="px-3 py-1 bg-surface border border-color rounded-full text-sm">
+                        Inter Font
+                    </span>
+                    <span class="px-3 py-1 bg-surface border border-color rounded-full text-sm font-poppins">
+                        Poppins Font
+                    </span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Theme toggle functionality
+        const themeToggle = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+
+        // Initialize theme
+        function initializeTheme() {
+            const savedTheme = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            
+            if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+                html.classList.add('dark');
+                themeToggle.textContent = '☀️ Toggle Theme';
+            } else {
+                themeToggle.textContent = '🌙 Toggle Theme';
+            }
+        }
+
+        // Toggle theme
+        themeToggle.addEventListener('click', () => {
+            const isDark = html.classList.toggle('dark');
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+            themeToggle.textContent = isDark ? '☀️ Toggle Theme' : '🌙 Toggle Theme';
+        });
+
+        // Initialize on page load
+        initializeTheme();
+
+        // Add staggered animation delays to cards
+        const cards = document.querySelectorAll('.animate-slide-up');
+        cards.forEach((card, index) => {
+            card.style.animationDelay = `${index * 0.1}s`;
+        });
+    </script>
+</body>
+</html>
