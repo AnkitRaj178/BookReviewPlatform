@@ -129,9 +129,10 @@ BookReviewPlatform/
 ### Health
 - `GET /api/health` - Health check
 
-## Deployment
+  ### Login id password
+  -`gmail ` -riteshsmriti707@gmail.com
+  -`password` - riteshsmriti@123
 
-This project is configured for deployment on Vercel. See [DEPLOYMENT.md](DEPLOYMENT.md) for detailed instructions.
 
 ### Quick Deploy to Vercel
 
